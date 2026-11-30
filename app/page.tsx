@@ -518,7 +518,7 @@ export default function Home() {
           </p>
           <div className="flex items-center gap-4">
             <Link
-              href="/privacy"
+              href="https://app.crowdia.ai/legal/privacy"
               className="font-inter text-xs text-white/25 hover:text-white/50 transition-colors"
             >
               Privacy Policy

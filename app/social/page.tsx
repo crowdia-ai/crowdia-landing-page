@@ -402,7 +402,7 @@ export default function SocialPage() {
         <p className="font-inter text-xs text-white/30">
           &copy; {new Date().getFullYear()} Crowdia. Tutti i diritti riservati.
           {" · "}
-          <Link href="/privacy" className="underline hover:text-white/60">
+          <Link href="https://app.crowdia.ai/legal/privacy" className="underline hover:text-white/60">
             Privacy Policy
           </Link>
         </p>

@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
     },
   ],
   redirects: async () => [
+    // Legal pages live in the app (single source of truth, notice v2026-10-27).
+    { source: "/privacy", destination: "https://app.crowdia.ai/legal/privacy", permanent: true },
+    { source: "/termini", destination: "https://app.crowdia.ai/legal/terms", permanent: true },
+    { source: "/cookie", destination: "https://app.crowdia.ai/legal/cookie", permanent: true },
     {
       source: "/partners",
       destination: "/circuits",

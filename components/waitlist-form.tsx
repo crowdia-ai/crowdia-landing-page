@@ -175,7 +175,7 @@ export function WaitlistForm({ buttonText = "Unisciti alla Lista d'Attesa", sour
                   <span className="font-inter text-xs text-white/60 leading-relaxed">
                     Ho letto e accetto la{" "}
                     <Link
-                      href="/privacy"
+                      href="https://app.crowdia.ai/legal/privacy"
                       target="_blank"
                       className="underline hover:text-white"
                     >
